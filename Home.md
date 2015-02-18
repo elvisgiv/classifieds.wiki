@@ -6,5 +6,6 @@
   - страница просмотра всех юзеров (users/index);
   - страница юзера с его данными (ФИО, телефон, потча) и всеми объявлениями, которые он размещал (user/show).
 * Объявление:
-  - страница создания объявления (user/notice/new)
+  - страница создания объявления (user/notice/new). форма с полями title, description, dropdown-lists category, radio button buy or sell,.... button create
+  - список всех объявлений (users/notices/index). страница с пагинацией (20 объявлений на странице), сортировкой по категориям и переключателем buy/sell. на странице - title объявления и время его создания. при нажатии на title переходим на страницу просмотра объявления (user/notice/show), на ней - title, description, author, time create, category.
 
